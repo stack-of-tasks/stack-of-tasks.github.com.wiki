@@ -86,7 +86,7 @@ repositories:
 #+end_src
 
 #+begin_src bash
-vcs import < sot_talos.repos
+vcs import --recursive < sot_talos.repos
 #+end_src
 
 You can create your own file by going in the src directory of your workspace, and then type:
